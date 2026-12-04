@@ -1,0 +1,9 @@
+# Liste des sources à télécharger (remplie par la tâche OUTRATL ; téléchargées par le double-clic Mac « REPLIK-sources »).
+# Format : identifiant | lien | début (s) | fin (s)   — auto | auto = vidéo ENTIÈRE (25 min max), la tâche choisit le meilleur moment.
+# RÈGLES : débats ANGLOPHONES (USA, Royaume-Uni…) HORIZONTAUX (podcasts, plateaux), jamais de Shorts ni de vidéos sous-titrées.
+# Sujets de société (argent, couple, travail, génération Z, célébrités). PAS de politique, religion, avortement, genre/identité, immigration, ni discours « red pill ».
+fa-biggest-loser | https://www.youtube.com/watch?v=QF1XYGOWiGQ | auto | auto
+fa-craziest-couple | https://www.youtube.com/watch?v=6ZB55_4ciR4 | auto | auto
+fa-most-privileged | https://www.youtube.com/watch?v=-6hPOTTzv0E | auto | auto
+fa-most-disgusting | https://www.youtube.com/watch?v=iFNYYSwDS1A | auto | auto
+fa-dumbest-couple | https://www.youtube.com/watch?v=Oc-sCE2WyKU | auto | auto
