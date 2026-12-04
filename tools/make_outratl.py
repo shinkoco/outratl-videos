@@ -26,6 +26,8 @@ W, H = 1080, 1920
 PH = H // 2                     # hauteur d'un panneau
 FPS = 30
 K, Y, M = (16, 17, 20), (37, 71, 232), (238, 240, 242)   # Y = bleu Electric (accent)
+# Zones de sécurité TikTok (relevées pour TELLR le 25/11) : haut 300 px, bas 420 px, côtés 120 px,
+# colonne de boutons à droite (x > 940) sous y = 900.
 SAFE_L, SAFE_R, SAFE_T = 120, 960, 300
 FONT = os.path.join(os.path.dirname(__file__), "fonts", "InstrumentSans.ttf")
 
@@ -137,7 +139,7 @@ def caption_png(text, path):
     img = Image.new("RGBA", (W, 320), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     f = font(48)
-    lines = layout(d, tokens(text), f, W - 2 * SAFE_L)[:3]
+    lines = layout(d, tokens(text), f, 740)[:3]   # boîte entre x≈150 et 930 : à gauche de la colonne de boutons TikTok (x > 940)
     box_text(d, lines, f, 20, 66)
     img.save(path)
 
